@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agrotech</title>
+    <!-- css linkup -->
+    <link rel="stylesheet" href="style.css">
+    <!-- tailwind and dasyUi cdn linkup -->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+   <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+
+        <!-- header section start -->
+        <header>
+  <div class="navbar bg-[#ffecce] shadow-lg px-4 lg:px-10">
+
+    <!-- Mobile Menu -->
+    <div class="navbar-start">
+      <div class="dropdown">
+        <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
+          <svg xmlns="http://www.w3.org/2000/svg"
+            class="h-5 w-5"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke="currentColor">
+            <path stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M4 6h16M4 12h8m-8 6h16" />
+          </svg>
+        </div>
+
+        <ul tabindex="0"
+          class="menu menu-sm dropdown-content mt-3 z-[1] p-2 shadow bg-white rounded-box w-52">
+          <li><a href="#">Home</a></li>
+          <li><a href="#">Service</a></li>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Contact</a></li>
+
+          <li>
+            <details>
+              <summary>Gallery</summary>
+              <ul class="p-2">
+                <li><a href="#">Gallery-1</a></li>
+                <li><a href="#">Gallery-2</a></li>
+              </ul>
+            </details>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Logo -->
+      <a href="#">
+        <img class="w-24 md:w-32" src="./images/logo-agrica-removebg-preview.png" alt="Logo">
+      </a>
+    </div>
+
+    <!-- Desktop Menu -->
+    <div class="navbar-center hidden lg:flex">
+      <ul class="menu menu-horizontal px-1 text-base font-medium">
+        <li>
+          <a class="hover:text-green-600 transition duration-300">
+            Home
+          </a>
+        </li>
+
+        <li>
+          <a class="hover:text-green-600 transition duration-300">
+            Service
+          </a>
+        </li>
+
+        <li>
+          <a class="hover:text-green-600 transition duration-300">
+            About
+          </a>
+        </li>
+
+        <li>
+          <a class="hover:text-green-600 transition duration-300">
+            Contact
+          </a>
+        </li>
+
+        <li>
+          <details>
+            <summary class="hover:text-green-600">
+              Gallery
+            </summary>
+            <ul class="bg-white rounded-box shadow-lg">
+              <li><a>Gallery-1</a></li>
+              <li><a>Gallery-2</a></li>
+            </ul>
+          </details>
+        </li>
+      </ul>
+    </div>
+
+    <!-- Button -->
+    <div class="navbar-end">
+      <a class="btn bg-green-600 hover:bg-green-700 text-white border-none rounded-full px-6">
+        Get Started
+      </a>
+    </div>
+
+  </div>
+</header>
+        <!-- header section end -->
+
+    <!-- main secction start -->
+     <main>
+       <!-- Hero Section Start -->
+<section class="relative h-screen">
+
+    <img src="./images/hero-image.jpeg"
+        alt="Hero Image"
+        class="w-full h-full object-cover">
+
+    <!-- Overlay -->
+    <div class="absolute inset-0 bg-black/50"></div>
+
+    <!-- Content -->
+    <div class="absolute inset-0 flex items-center justify-center text-center px-5">
+
+        <div class="max-w-3xl text-white">
+
+            <h1 class="text-4xl md:text-6xl font-bold mb-5 leading-tight">
+                Fresh & Organic Agriculture For Better Future
+            </h1>
+
+            <p class="text-lg md:text-xl mb-8">
+                Growing healthy crops with modern technology and sustainable farming practices.
+            </p>
+
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="#gallery" class="btn bg-green-600 hover:bg-green-700 text-white border-none">
+                    Explore Gallery
+                </a>
+
+                <a href="#" class="btn btn-outline text-white hover:bg-white hover:text-black">
+                    Learn More
+                </a>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- Hero Section End -->
+
+           <!-- Gallery Section Start -->
+<section id="gallery" class="max-w-7xl mx-auto py-20 px-5">
+
+    <div class="text-center mb-12">
+
+        <p class="text-green-600 font-semibold uppercase tracking-widest">
+            Our Collection
+        </p>
+
+        <h2 class="text-4xl font-bold mt-2">
+            Agriculture Gallery
+        </h2>
+
+        <p class="text-gray-500 mt-4 max-w-2xl mx-auto">
+            Explore our farming activities, organic crops, and modern agricultural techniques.
+        </p>
+
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+        <div class="overflow-hidden rounded-2xl shadow-lg group">
+            <img src="./images/gl-1.jpeg"
+                class="w-full h-72 object-cover transition duration-500 group-hover:scale-110">
+        </div>
+
+        <div class="overflow-hidden rounded-2xl shadow-lg group">
+            <img src="./images/gl-2.jpeg"
+                class="w-full h-72 object-cover transition duration-500 group-hover:scale-110">
+        </div>
+
+        <div class="overflow-hidden rounded-2xl shadow-lg group">
+            <img src="./images/gl-3.jpeg"
+                class="w-full h-72 object-cover transition duration-500 group-hover:scale-110">
+        </div>
+
+        <div class="overflow-hidden rounded-2xl shadow-lg group">
+            <img src="./images/gl-2.jpeg"
+                class="w-full h-72 object-cover transition duration-500 group-hover:scale-110">
+        </div>
+
+        <div class="overflow-hidden rounded-2xl shadow-lg group">
+            <img src="./images/gl-1.jpeg"
+                class="w-full h-72 object-cover transition duration-500 group-hover:scale-110">
+        </div>
+
+        <div class="overflow-hidden rounded-2xl shadow-lg group">
+            <img src="./images/gl-3.jpeg"
+                class="w-full h-72 object-cover transition duration-500 group-hover:scale-110">
+        </div>
+
+    </div>
+
+</section>
+<!-- Gallery Section End -->
+
+<!-- special offer section start -->
+<section class="w-full bg-gradient-to-b from-[#ffecce] to-[#ffe6b3] py-16 px-5 mx-auto">
+
+    <div class="max-w-7xl mx-auto">
+        <!-- Section Header -->
+        <div class="text-center mb-12">
+            <p class="text-green-600 font-semibold uppercase tracking-widest text-sm mb-3">
+                Limited Time Offer
+            </p>
+            <h2 class="text-4xl md:text-5xl font-bold mb-4 text-gray-800">
+                Special Offer: 20% Off on Organic
+            </h2>
+            <p class="text-gray-600 text-lg max-w-2xl mx-auto leading-relaxed">
+                Lorem ipsum dolor, sit amet consectetur adipisicing elit. Delectus nisi, fugiat ad corrupti illo facere esse mollitia dolores magnam qui.
+            </p>
+        </div>
+
+        <!-- Cards Grid -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
+            
+            <!-- Card 1 -->
+            <div class="offer-card group bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition-all duration-300">
+                <div class="p-6 md:p-8">
+                    <div class="mb-4 flex justify-center">
+                        <img src="./images/card-1.png" alt="Farm product" class="h-20 md:h-24 object-contain">
+                    </div>
+                    <h3 class="font-bold text-xl md:text-2xl text-gray-800 mb-3 group-hover:text-green-600 transition-colors">
+                        Farm Leading Max
+                    </h3>
+                    <p class="text-gray-600 text-sm md:text-base leading-relaxed mb-4">
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas, voluptate. Lorem ipsum dolor sit amet.
+                    </p>
+                    <button class="w-full bg-green-600 hover:bg-green-700 text-white font-semibold py-2 md:py-3 rounded-lg transition-colors duration-300">
+                        Learn More
+                    </button>
+                </div>
+                <div class="h-1 bg-gradient-to-r from-green-500 to-green-600 transform scale-x-0 group-hover:scale-x-100 transition-transform duration-300 origin-left"></div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="offer-card group bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition-all duration-300">
+                <div class="p-6 md:p-8">
+                    <div class="mb-4 flex justify-center">
+                        <img src="./images/card-1.png" alt="Farm product" class="h-20 md:h-24 object-contain">
+                    </div>
+                    <h3 class="font-bold text-xl md:text-2xl text-gray-800 mb-3 group-hover:text-green-600 transition-colors">
+                        Farm Leading Max
+                    </h3>
+                    <p class="text-gray-600 text-sm md:text-base leading-relaxed mb-4">
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas, voluptate. Lorem ipsum dolor sit amet.
+                    </p>
+                    <button class="w-full bg-green-600 hover:bg-green-700 text-white font-semibold py-2 md:py-3 rounded-lg transition-colors duration-300">
+                        Learn More
+                    </button>
+                </div>
+                <div class="h-1 bg-gradient-to-r from-green-500 to-green-600 transform scale-x-0 group-hover:scale-x-100 transition-transform duration-300 origin-left"></div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="offer-card group bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition-all duration-300">
+                <div class="p-6 md:p-8">
+                    <div class="mb-4 flex justify-center">
+                        <img src="./images/card-1.png" alt="Farm product" class="h-20 md:h-24 object-contain">
+                    </div>
+                    <h3 class="font-bold text-xl md:text-2xl text-gray-800 mb-3 group-hover:text-green-600 transition-colors">
+                        Farm Leading Max
+                    </h3>
+                    <p class="text-gray-600 text-sm md:text-base leading-relaxed mb-4">
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas, voluptate. Lorem ipsum dolor sit amet.
+                    </p>
+                    <button class="w-full bg-green-600 hover:bg-green-700 text-white font-semibold py-2 md:py-3 rounded-lg transition-colors duration-300">
+                        Learn More
+                    </button>
+                </div>
+                <div class="h-1 bg-gradient-to-r from-green-500 to-green-600 transform scale-x-0 group-hover:scale-x-100 transition-transform duration-300 origin-left"></div>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="offer-card group bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition-all duration-300">
+                <div class="p-6 md:p-8">
+                    <div class="mb-4 flex justify-center">
+                        <img src="./images/card-1.png" alt="Farm product" class="h-20 md:h-24 object-contain">
+                    </div>
+                    <h3 class="font-bold text-xl md:text-2xl text-gray-800 mb-3 group-hover:text-green-600 transition-colors">
+                        Farm Leading Max
+                    </h3>
+                    <p class="text-gray-600 text-sm md:text-base leading-relaxed mb-4">
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas, voluptate. Lorem ipsum dolor sit amet.
+                    </p>
+                    <button class="w-full bg-green-600 hover:bg-green-700 text-white font-semibold py-2 md:py-3 rounded-lg transition-colors duration-300">
+                        Learn More
+                    </button>
+                </div>
+                <div class="h-1 bg-gradient-to-r from-green-500 to-green-600 transform scale-x-0 group-hover:scale-x-100 transition-transform duration-300 origin-left"></div>
+            </div>
+
+            <!-- Card 5 -->
+            <div class="offer-card group bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition-all duration-300">
+                <div class="p-6 md:p-8">
+                    <div class="mb-4 flex justify-center">
+                        <img src="./images/card-1.png" alt="Farm product" class="h-20 md:h-24 object-contain">
+                    </div>
+                    <h3 class="font-bold text-xl md:text-2xl text-gray-800 mb-3 group-hover:text-green-600 transition-colors">
+                        Farm Leading Max
+                    </h3>
+                    <p class="text-gray-600 text-sm md:text-base leading-relaxed mb-4">
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas, voluptate. Lorem ipsum dolor sit amet.
+                    </p>
+                    <button class="w-full bg-green-600 hover:bg-green-700 text-white font-semibold py-2 md:py-3 rounded-lg transition-colors duration-300">
+                        Learn More
+                    </button>
+                </div>
+                <div class="h-1 bg-gradient-to-r from-green-500 to-green-600 transform scale-x-0 group-hover:scale-x-100 transition-transform duration-300 origin-left"></div>
+            </div>
+
+            <!-- Card 6 -->
+            <div class="offer-card group bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition-all duration-300">
+                <div class="p-6 md:p-8">
+                    <div class="mb-4 flex justify-center">
+                        <img src="./images/card-1.png" alt="Farm product" class="h-20 md:h-24 object-contain">
+                    </div>
+                    <h3 class="font-bold text-xl md:text-2xl text-gray-800 mb-3 group-hover:text-green-600 transition-colors">
+                        Farm Leading Max
+                    </h3>
+                    <p class="text-gray-600 text-sm md:text-base leading-relaxed mb-4">
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas, voluptate. Lorem ipsum dolor sit amet.
+                    </p>
+                    <button class="w-full bg-green-600 hover:bg-green-700 text-white font-semibold py-2 md:py-3 rounded-lg transition-colors duration-300">
+                        Learn More
+                    </button>
+                </div>
+                <div class="h-1 bg-gradient-to-r from-green-500 to-green-600 transform scale-x-0 group-hover:scale-x-100 transition-transform duration-300 origin-left"></div>
+            </div>
+
+        </div>
+    </div>
+
+</section>
+<!-- special offer section end -->
+
+<!-- Agriculture Farm -->
+ <section class="border border-red-900 relative">
+    <img src="./images/village-farm.jpeg" class="w-full h-[80vh]">
+
+    <h1 class="absolute top-[20%] md:top-[30%] left-[10%] md:left-[40%] text-white font-extrabold text-3xl">We Are Agrica Farmars</h1>
+    <p class="absolute top-[30%] md:top-[40%] md:left-[25%] text-center flex justify-center items-center content-center text-xl text-white">Lorem ipsum dolor sit amet consectetur adipisicing elit. <br> Expedita illo optio odio consequuntur quis nostrum facilis unde nobis magni pariatur,<br> distinctio voluptas earum facere error commodi saepe sunt tenetur eum?  <br> voluptatum quia impedit voluptates animi assumenda saepe quod, deleniti, quasi, <br> explicabo hic tenetur. Illum officiis dolore nisi natus nobis?</p>
+        <a href="#" class="buttonClass bg-yellow-500 p-2 rounded-md absolute  bottom-[18%] left-[38%] md:bottom-[20%] md:left-[48%]">Get In Touchs 
+        </a>
+ </section>
+     </main>
+     <!-- main secction end -->
+
+
+     <!-- footer section start -->
+        <footer></footer>
+        <!-- footer section end -->
+</body>
+</html>

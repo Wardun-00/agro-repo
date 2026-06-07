@@ -1,0 +1,17 @@
+.menu{
+    font: 500 1.2rem 'Poppins', sans-serif;
+}
+
+.gallery-image {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: block;
+}
+
+.gallery-image:hover {
+    transform: translateY(-6px) scale(1.02);
+    box-shadow: 0 16px 30px rgba(0, 0, 0, 0.16);
+}
+
